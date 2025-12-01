@@ -100,6 +100,32 @@ O projeto segue **Clean Architecture** e **Hexagonal Architecture** (Ports & Ada
 
 ---
 
+## 🌐 Hospedagem e Deploy — **Vercel**
+
+O **DocFlow** pode ser acessado facilmente através de uma implantação no **Vercel**, permitindo visualização instantânea do projeto sem necessidade de instalação local.
+
+### 🔗 Acesse a versão online
+> Clique no link abaixo para testar a aplicação imediatamente:
+
+*([DocFlow](https://doc-flow-ebon.vercel.app/))*
+
+### 🚀 Deploy no Vercel
+
+Você pode publicar sua própria versão do DocFlow em poucos minutos:
+
+```bash
+# Instale a CLI do Vercel (caso não tenha)
+npm i -g vercel
+
+# Faça login
+vercel login
+
+# Faça deploy do projeto
+vercel deploy
+```
+Qualquer push na branch principal atualiza o deploy automaticamente.
+---
+
 ## 🚀 Instalação e Uso
 
 ### Pré-requisitos
